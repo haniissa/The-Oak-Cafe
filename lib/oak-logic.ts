@@ -139,3 +139,63 @@ export function validateOrderInput(
 
   return { valid: true, normalizedItems };
 }
+
+export function createLocalReservation(input: ReservationInput) {
+  const validation = validateReservationInput(input);
+  if (!validation.valid) {
+    return { ok: false as const, error: validation.error };
+  }
+
+  const zone = SEATING_ZONES.find((z) => z.id === validation.zoneId)!;
+  const slot = GUEST_TIME_SLOTS.find((s) => s.id === validation.slotId)!;
+  const suffix = Math.floor(400 + (Date.now() % 500));
+
+  return {
+    ok: true as const,
+    reservation: {
+      id: `OAK-T${suffix}`,
+      zoneId: zone.id,
+      zoneNameEn: zone.label.en,
+      zoneNameAr: zone.label.ar,
+      slotId: slot.id,
+      slotLabelEn: slot.label.en,
+      slotLabelAr: slot.label.ar,
+      createdAt: new Date().toISOString(),
+    },
+  };
+}
+
+export function createLocalOrder(
+  input: OrderInput,
+  catalog: MenuItem[] = MENU_ITEMS
+) {
+  const validation = validateOrderInput(input, catalog);
+  if (!validation.valid) {
+    return { ok: false as const, error: validation.error };
+  }
+
+  const area = DELIVERY_AREAS.find((a) => a.id === input.areaId)!;
+  const summary = calculateCartSummary(validation.normalizedItems, area.id, catalog);
+  const priceMap = new Map(catalog.map((item) => [item.id, item.price]));
+  const suffix = Math.floor(1000 + (Date.now() % 8900));
+
+  return {
+    ok: true as const,
+    order: {
+      id: `OAK-${suffix}`,
+      areaId: area.id,
+      areaLabelEn: area.label.en,
+      areaLabelAr: area.label.ar,
+      etaMinutes: area.etaMinutes,
+      items: validation.normalizedItems.map((entry) => ({
+        id: entry.id,
+        qty: entry.qty,
+        unitPrice: priceMap.get(entry.id) ?? 0,
+      })),
+      subtotal: summary.subtotal,
+      deliveryFee: summary.deliveryFee,
+      total: summary.total,
+      createdAt: new Date().toISOString(),
+    },
+  };
+}

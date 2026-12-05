@@ -12,6 +12,8 @@ import {
   CartItem,
   addItemToCart,
   calculateCartSummary,
+  createLocalOrder,
+  createLocalReservation,
   filterMenuItems,
   formatJod,
   removeCartItem,
@@ -25,6 +27,8 @@ import { SpacesSection } from './SpacesSection';
 import { MatchBanner } from './MatchBanner';
 import { Footer } from './Footer';
 import { OrderDrawer } from './OrderDrawer';
+
+const IS_STATIC_DEMO = process.env.NEXT_PUBLIC_STATIC_DEMO === 'true';
 
 export function OakCafeApp() {
   const [lang, setLang] = useState<Language>('en');
@@ -93,15 +97,35 @@ export function OakCafeApp() {
     setReservationError(null);
     setIsSubmittingReservation(true);
 
+    const payload = { zoneId: selectedZone, slotId: selectedSlot };
+
+    if (IS_STATIC_DEMO) {
+      const localResult = createLocalReservation(payload);
+      if (!localResult.ok) {
+        setReservationError(localResult.error);
+      } else {
+        setLatestReservation(localResult.reservation);
+      }
+      setIsSubmittingReservation(false);
+      return;
+    }
+
     try {
       const response = await fetch('/api/reservations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          zoneId: selectedZone,
-          slotId: selectedSlot,
-        }),
+        body: JSON.stringify(payload),
       });
+      const contentType = response.headers.get('content-type') ?? '';
+      if (response.status === 404 || !contentType.includes('application/json')) {
+        const localResult = createLocalReservation(payload);
+        if (localResult.ok) {
+          setLatestReservation(localResult.reservation);
+        } else {
+          setReservationError(localResult.error);
+        }
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setReservationError(data.error ?? 'Could not confirm your reservation.');
@@ -109,7 +133,12 @@ export function OakCafeApp() {
         setLatestReservation(data.reservation as ReservationRecord);
       }
     } catch {
-      setReservationError('Network error while confirming reservation.');
+      const localResult = createLocalReservation(payload);
+      if (localResult.ok) {
+        setLatestReservation(localResult.reservation);
+      } else {
+        setReservationError('Network error while confirming reservation.');
+      }
     } finally {
       setIsSubmittingReservation(false);
     }
@@ -120,15 +149,37 @@ export function OakCafeApp() {
     setOrderError(null);
     setIsPlacingOrder(true);
 
+    const payload = { areaId: selectedArea, items: cart };
+
+    if (IS_STATIC_DEMO) {
+      const localResult = createLocalOrder(payload, MENU_ITEMS);
+      if (!localResult.ok) {
+        setOrderError(localResult.error);
+      } else {
+        setConfirmedOrder(localResult.order);
+        setCart([]);
+      }
+      setIsPlacingOrder(false);
+      return;
+    }
+
     try {
       const response = await fetch('/api/orders', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          areaId: selectedArea,
-          items: cart,
-        }),
+        body: JSON.stringify(payload),
       });
+      const contentType = response.headers.get('content-type') ?? '';
+      if (response.status === 404 || !contentType.includes('application/json')) {
+        const localResult = createLocalOrder(payload, MENU_ITEMS);
+        if (localResult.ok) {
+          setConfirmedOrder(localResult.order);
+          setCart([]);
+        } else {
+          setOrderError(localResult.error);
+        }
+        return;
+      }
       const data = await response.json();
       if (!response.ok) {
         setOrderError(data.error ?? 'Could not place your delivery order.');
@@ -137,7 +188,13 @@ export function OakCafeApp() {
         setCart([]);
       }
     } catch {
-      setOrderError('Network error while placing your order.');
+      const localResult = createLocalOrder(payload, MENU_ITEMS);
+      if (localResult.ok) {
+        setConfirmedOrder(localResult.order);
+        setCart([]);
+      } else {
+        setOrderError('Network error while placing your order.');
+      }
     } finally {
       setIsPlacingOrder(false);
     }

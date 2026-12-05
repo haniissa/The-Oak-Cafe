@@ -4,6 +4,8 @@ import { MENU_ITEMS } from './oak-data';
 import {
   addItemToCart,
   calculateCartSummary,
+  createLocalOrder,
+  createLocalReservation,
   filterMenuItems,
   formatJod,
   removeCartItem,
@@ -94,4 +96,25 @@ test('validateOrderInput rejects empty bags or invalid items and accepts valid o
     items: [{ id: 'halloumi', qty: 2 }],
   });
   assert.equal(valid.valid, true);
+});
+
+test('createLocalReservation and createLocalOrder produce valid static-demo confirmations', () => {
+  const res = createLocalReservation({ zoneId: 'lounge', slotId: '2-20:00' });
+  assert.equal(res.ok, true);
+  if (res.ok) {
+    assert.match(res.reservation.id, /^OAK-T\d+$/);
+    assert.equal(res.reservation.zoneId, 'lounge');
+  }
+
+  const ord = createLocalOrder({
+    areaId: 'abdali',
+    items: [{ id: 'breakfast', qty: 1 }],
+  });
+  assert.equal(ord.ok, true);
+  if (ord.ok) {
+    assert.match(ord.order.id, /^OAK-\d+$/);
+    assert.equal(ord.order.subtotal, 14.5);
+    assert.equal(ord.order.deliveryFee, 1.5);
+    assert.equal(ord.order.total, 16.0);
+  }
 });

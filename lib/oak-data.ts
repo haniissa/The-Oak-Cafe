@@ -43,11 +43,18 @@ export interface GuestTimeSlot {
   label: LocalizedText;
 }
 
+const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/$/, '');
+
+export function withBasePath(path: string): string {
+  if (!path.startsWith('/')) return path;
+  return `${BASE_PATH}${path}`;
+}
+
 export const HERO_IMAGES = {
-  main: '/images/hero_olive_terrace_1796466966215.jpg',
-  valet: '/images/space_emerald_lounge_1796466968877.jpg',
-  delivery: '/images/menu_specialty_coffee_1796466970382.jpg',
-  matchBanner: '/images/match_glass_pergola_1796466972668.jpg',
+  main: withBasePath('/images/hero_olive_terrace_1796466966215.jpg'),
+  valet: withBasePath('/images/space_emerald_lounge_1796466968877.jpg'),
+  delivery: withBasePath('/images/menu_specialty_coffee_1796466970382.jpg'),
+  matchBanner: withBasePath('/images/match_glass_pergola_1796466972668.jpg'),
 } as const;
 
 export const MENU_ITEMS: MenuItem[] = [
@@ -55,7 +62,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'breakfast',
     category: 'breakfast',
     price: 14.5,
-    image: '/images/menu_levantine_breakfast_1796466967648.jpg',
+    image: withBasePath('/images/menu_levantine_breakfast_1796466967648.jpg'),
     title: {
       en: 'Oak Levantine Breakfast',
       ar: 'فطور ذا أوك الشامي',
@@ -73,7 +80,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'claypot',
     category: 'mains',
     price: 11.0,
-    image: '/images/menu_claypot_kibbeh_1796466968609.jpg',
+    image: withBasePath('/images/menu_claypot_kibbeh_1796466968609.jpg'),
     imageClassName: 'w-full h-full object-cover object-left-top',
     title: {
       en: 'Claypot Chicken & Kibbeh',
@@ -92,7 +99,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'chicken',
     category: 'mains',
     price: 9.5,
-    image: '/images/menu_claypot_kibbeh_1796466968609.jpg',
+    image: withBasePath('/images/menu_claypot_kibbeh_1796466968609.jpg'),
     imageClassName: 'w-full h-full object-cover object-center scale-110',
     title: {
       en: 'Herb-Grilled Chicken Plate',
@@ -111,7 +118,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'halloumi',
     category: 'mains',
     price: 6.75,
-    image: '/images/menu_claypot_kibbeh_1796466968609.jpg',
+    image: withBasePath('/images/menu_claypot_kibbeh_1796466968609.jpg'),
     imageClassName: 'w-full h-full object-cover object-right-bottom scale-125 origin-bottom-right',
     title: {
       en: 'Grilled Halloumi Salad',
@@ -130,7 +137,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'coffee',
     category: 'drinks',
     price: 3.25,
-    image: '/images/menu_specialty_coffee_1796466970382.jpg',
+    image: withBasePath('/images/menu_specialty_coffee_1796466970382.jpg'),
     imageClassName: 'w-full h-full object-cover object-left-bottom',
     title: {
       en: 'Specialty & Turkish Coffee',
@@ -149,7 +156,7 @@ export const MENU_ITEMS: MenuItem[] = [
     id: 'tea',
     category: 'drinks',
     price: 8.0,
-    image: '/images/menu_specialty_coffee_1796466970382.jpg',
+    image: withBasePath('/images/menu_specialty_coffee_1796466970382.jpg'),
     imageClassName: 'w-full h-full object-cover object-right scale-125 origin-right',
     title: {
       en: 'Oak Mint Tea & Terrace',
@@ -169,7 +176,7 @@ export const MENU_ITEMS: MenuItem[] = [
 export const SPACES: SpaceItem[] = [
   {
     id: 'terrace',
-    image: '/images/hero_olive_terrace_1796466966215.jpg',
+    image: withBasePath('/images/hero_olive_terrace_1796466966215.jpg'),
     imageClassName: 'w-full h-full object-cover object-center',
     title: {
       en: 'Olive Tree Terrace',
@@ -194,7 +201,7 @@ export const SPACES: SpaceItem[] = [
   },
   {
     id: 'hall',
-    image: '/images/space_emerald_lounge_1796466968877.jpg',
+    image: withBasePath('/images/space_emerald_lounge_1796466968877.jpg'),
     imageClassName: 'w-full h-full object-cover object-top',
     title: {
       en: 'Chandelier Hall',
@@ -219,7 +226,7 @@ export const SPACES: SpaceItem[] = [
   },
   {
     id: 'lounge',
-    image: '/images/space_emerald_lounge_1796466968877.jpg',
+    image: withBasePath('/images/space_emerald_lounge_1796466968877.jpg'),
     imageClassName: 'w-full h-full object-cover object-right-bottom scale-125 origin-right',
     title: {
       en: 'Emerald Oak Lounge',
