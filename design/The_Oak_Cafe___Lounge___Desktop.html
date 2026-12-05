@@ -1,0 +1,860 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Oak Cafe &amp; Lounge — Amman</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c7544e2702765667===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#042F1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#1E4631',
+        'on-primary-container': '#CEFBDD',
+        'secondary': '#7F5600',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFC568',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#441D1F',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#5E3234',
+        'on-tertiary-container': '#FFDADA',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#FCF9F4',
+        'on-background': '#1C1C19',
+        'surface': '#FCF9F4',
+        'surface-dim': '#DCDAD5',
+        'surface-bright': '#FCF9F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F3EE',
+        'surface-container': '#F0EDE9',
+        'surface-container-high': '#EBE8E3',
+        'surface-container-highest': '#E5E2DD',
+        'on-surface': '#1C1C19',
+        'surface-variant': '#DDE4DD',
+        'on-surface-variant': '#414943',
+        'outline': '#717972',
+        'outline-variant': '#C1C8C1',
+        'inverse-surface': '#31302D',
+        'inverse-on-surface': '#F3F0EB',
+        'inverse-primary': '#A5D1B4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'arabic-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html[dir="rtl"] body,
+    html[dir="rtl"] h1,
+    html[dir="rtl"] h2,
+    html[dir="rtl"] h3,
+    html[dir="rtl"] p,
+    html[dir="rtl"] span,
+    html[dir="rtl"] button,
+    html[dir="rtl"] a,
+    html[dir="rtl"] input,
+    html[dir="rtl"] select {
+      font-family: "Tajawal", sans-serif !important;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-4 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="#" class="flex items-center gap-3">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-primary text-on-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">park</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-on-surface leading-tight" data-i18n="brandName" data-design-text-token="title-lg">The Oak Cafe</span>
+              <span class="font-label text-label-sm text-on-surface-variant" data-i18n="brandSub" data-design-text-token="label-sm">Lounge &amp; Terrace · Abdali</span>
+            </div>
+          </a>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="#menu" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-i18n="navMenu" data-design-text-token="label-lg">Menu</a>
+          <a href="#spaces" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-i18n="navSpaces" data-design-text-token="label-lg">Spaces</a>
+          <a href="#matches" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-i18n="navMatches" data-design-text-token="label-lg">Live Matches</a>
+          <a href="#visit" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-i18n="navVisit" data-design-text-token="label-lg">Visit Us</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: chip-with-icon -->
+          <button id="lang-toggle" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 rounded-full bg-surface-container-low text-on-surface border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">translate</span>
+            <span id="lang-toggle-label" data-design-text-token="label-lg">العربية</span>
+          </button>
+
+          <button id="cart-open-btn" type="button" class="inline-flex items-center gap-2 rounded bg-surface-container-low text-primary border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span data-i18n="bagLabel" data-design-text-token="label-lg">Order</span>
+            <span id="cart-count" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm tabular-nums">0</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="#hero-widget" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-5 py-2.5 font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-primary-container">
+            <span data-i18n="bookCta" data-design-text-token="label-lg">Book a Table</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Conversion Split Hero -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start rounded-full bg-surface-container-low border border-outline-variant px-3.5 py-1.5">
+              <span class="material-symbols-outlined text-body-md text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="font-label text-label-sm text-on-surface" data-i18n="heroBadge" data-design-text-token="label-sm">Abdali, Amman · Open 8:00 AM – 2:00 AM</span>
+            </div>
+
+            <h1 class="font-display text-display-lg text-on-surface text-balance" data-i18n="heroTitle" data-design-text-token="display-lg">
+              Amman&#39;s All-Day Table &amp; Evening Olive Terrace
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-i18n="heroSubtitle" data-design-text-token="body-lg">
+              Start with wood-fired manousheh and Levantine breakfast, dine indoors beneath crystal chandeliers, or unwind with specialty coffee, shisha, and live matches under the olive trees.
+            </p>
+
+            <!-- Dual-Tab Conversion Widget -->
+            <!-- COMPONENT: tabs-horizontal -->
+            <div id="hero-widget" data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="rounded-md bg-surface-container-lowest border border-outline-variant p-5 flex flex-col gap-4">
+              <div role="tablist" aria-label="Booking or Delivery" class="grid grid-cols-2 gap-1 p-1 rounded bg-surface-container">
+                <button role="tab" id="tab-book" aria-selected="true" aria-controls="panel-book" tabindex="0" class="rounded-sm bg-primary text-on-primary py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change">
+                  <span data-i18n="tabBook" data-design-text-token="label-lg">Reserve a Table</span>
+                </button>
+                <button role="tab" id="tab-order" aria-selected="false" aria-controls="panel-order" tabindex="-1" class="rounded-sm text-on-surface-variant hover:text-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change">
+                  <span data-i18n="tabOrder" data-design-text-token="label-lg">Order Delivery</span>
+                </button>
+              </div>
+
+              <!-- Panel 1: Reserve Table -->
+              <form id="panel-book" role="tabpanel" aria-labelledby="tab-book" class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-i18n="labelZone" data-design-text-token="label-sm">Seating Zone</span>
+                  <select id="booking-zone" class="rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md py-2.5 px-3">
+                    <option value="terrace" data-i18n="zoneTerrace">Olive Tree Terrace</option>
+                    <option value="pergola" data-i18n="zonePergola">Glass Pergola (Matches)</option>
+                    <option value="hall" data-i18n="zoneHall">Chandelier Hall</option>
+                    <option value="lounge" data-i18n="zoneLounge">Emerald Oak Lounge</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-i18n="labelGuests" data-design-text-token="label-sm">Guests &amp; Time</span>
+                  <select id="booking-time" class="rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md py-2.5 px-3">
+                    <option value="2-20:00">2 Guests · 8:00 PM</option>
+                    <option value="4-20:30" selected>4 Guests · 8:30 PM</option>
+                    <option value="6-21:00">6 Guests · 9:00 PM</option>
+                    <option value="2-10:00">2 Guests · 10:00 AM</option>
+                  </select>
+                </label>
+                <button id="booking-submit" type="submit" class="w-full rounded bg-primary text-on-primary py-2.5 px-5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span data-i18n="btnConfirmTable" data-design-text-token="label-lg">Confirm Table</span>
+                </button>
+              </form>
+
+              <!-- Panel 2: Order Delivery -->
+              <div id="panel-order" role="tabpanel" aria-labelledby="tab-order" class="hidden grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+                <label class="flex flex-col gap-1 sm:col-span-2">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-i18n="labelArea" data-design-text-token="label-sm">Delivery Area in Amman</span>
+                  <select class="rounded bg-surface-container-low border border-outline-variant text-on-surface font-body text-body-md py-2.5 px-3">
+                    <option>Abdali &amp; Boulevard (20–30 min)</option>
+                    <option>Shmeisani (25–35 min)</option>
+                    <option>Jabal Amman &amp; Rainbow St (30–40 min)</option>
+                    <option>Abdoun &amp; Sweifieh (35–45 min)</option>
+                  </select>
+                </label>
+                <a href="#menu" class="w-full inline-flex items-center justify-center rounded bg-primary text-on-primary py-2.5 px-5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span data-i18n="btnStartOrder" data-design-text-token="label-lg">Browse Menu</span>
+                </a>
+              </div>
+
+              <div id="booking-feedback" class="hidden rounded bg-surface-container-low border border-outline-variant px-4 py-2.5 flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">check_circle</span>
+                <span id="booking-feedback-text" class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Table request received! We&#39;ll hold your spot in Abdali.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual -->
+          <div class="lg:col-span-6 relative">
+            <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoywv8Syx73C1rlBq7nQQ3bSsLQZBRp4P9V1cO45JVGF9BUJfW8WJbLpyX2nq45ctMexX7FkijNMn3sNdYsvBzXJm9ZpvoFeMjqeOQ8dJO_dezpP55WmF5w_nVFqMtPvPQqOA1prchT0XjBzkskdeVBP_XhZ5U8zyL15GHXNcpQzJ2jv3mSYMja67BEdD4gCivqGGfrgwOICB3-XfPOnu18jdCMe3XAjcARyucHGczUVdL_aZv3roz27abTnU48vjxTQ" alt="The Oak Cafe evening outdoor olive tree terrace overlooking Abdali towers" class="w-full h-full object-cover" data-stitch-original-src="0ed0a88d34ba79cc===../../images/google-maps-image-0c6588.jpg">
+            </div>
+            <div class="mt-4 grid grid-cols-2 gap-4">
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXdFnTylDRBkMgTVeXsr8i5mPAs2XkXVGaAbq-DSnV5VNXt7XkuzYi2eDkXuAVtrUjwK2WqIk94flPGDzgYjNl8rWOJUWzcluTb8P-r7P31bkE9lQ5rFuVG6Wyqsk9XYU36X2ACE8z96A_Vo9v3pUeaIEm39bCWQnHWbw9qNxvRw1I5rkaD_2BmQJFX3Z8eDPMBAPL546JAu2hPFaG6ptrSUUt3SMIsUFZrMD4pD5l8igD7jBGn9DOy2qtBn7XwxrsPeYO" alt="The Oak Lounge illuminated exterior" class="w-14 h-14 rounded object-cover shrink-0" data-stitch-original-src="6087bb25aea2d4b0===../../images/google-maps-image-3-4b3d4a.jpg">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-surface" data-i18n="highlight1Title" data-design-text-token="title-md">Valet &amp; Terrace</span>
+                  <span class="font-body text-body-md text-on-surface-variant" data-i18n="highlight1Sub" data-design-text-token="body-md">Abdali Plaza entrance</span>
+                </div>
+              </div>
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-4 flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX6wEnh5O1ZTBfmzzS6QxtM1l46qTOgNiv8eOcYEA_bARqeYoqC6JVctNdwJcl0foJpNbwc7zTYVK7nkqckj400iCPkG6O5dSPzh2Vkf0_YZqC9-yVAX5VuPYjpq-gQiLdCrvYYdou9DuS3iHMQu6AyRe4ixzOL7w9kN6iYBH-sUWMUjuo6FoxFqKLawH9jLnXMvRCVr3GsNeCudY0K7U0_ZEEls0KNdTRRMbJo0cftxKLqDUB0TuaswlC6ti4Qsf8W81G" alt="Specialty coffee and Turkish roast" class="w-14 h-14 rounded object-cover shrink-0" data-stitch-original-src="658672fa15bd6f78===../../images/google-maps-image-6-8d07f0.jpg">
+                <div class="flex flex-col">
+                  <span class="font-title text-title-md text-on-surface" data-i18n="highlight2Title" data-design-text-token="title-md">Express Delivery</span>
+                  <span class="font-body text-body-md text-on-surface-variant" data-i18n="highlight2Sub" data-design-text-token="body-md">Hot to your door in 30m</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Menu & Quick Order -->
+      <section id="menu" class="bg-surface-container-low border-y border-outline-variant py-12">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg text-on-surface" data-i18n="menuTitle" data-design-text-token="headline-lg">Signature Menu &amp; Quick Order</h2>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-i18n="menuSub" data-design-text-token="body-md">
+                Prepared fresh to order for dine-in or fast delivery across Amman.
+              </p>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Menu categories">
+              <button type="button" data-filter="all" aria-pressed="true" class="menu-filter-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change">
+                <span data-i18n="catAll" data-design-text-token="label-lg">All</span>
+              </button>
+              <button type="button" data-filter="breakfast" aria-pressed="false" class="menu-filter-btn rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-i18n="catBreakfast" data-design-text-token="label-lg">Breakfast</span>
+              </button>
+              <button type="button" data-filter="mains" aria-pressed="false" class="menu-filter-btn rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-i18n="catMains" data-design-text-token="label-lg">Mains &amp; Salads</span>
+              </button>
+              <button type="button" data-filter="drinks" aria-pressed="false" class="menu-filter-btn rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-i18n="catDrinks" data-design-text-token="label-lg">Coffee &amp; Shisha</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Item 1 -->
+            <article data-category="breakfast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHkEzaMYkxocwUaVOrBXcCzWxq21epYF2mHnSrWpjP6G1cq5LJipB7BfdPMKKw-3LT3sJo2owvrmgZ3jmGyfgyU-xrFh3jDNbGE47D3m1XtvIrk4n3jCH7vqw8Kpx1RHyktLjWLCLjKZZoUCbnmWJXLeKpqUKkgkWnao49d5dqFFND0jETmbOEi3w81IO0R59KTCM6Q3Q7iStXj3zJSrzXGTTI8IskiPZxoITgKWv-2qGd6UGpWVDWpTiG62o1KzauZkZR3Q" alt="The Oak Levantine Breakfast Spread" class="w-full h-full object-cover" data-stitch-original-src="88714f78f35dae1e===../../images/google-maps-image-12-043413.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item1Title" data-design-text-token="title-lg">Oak Levantine Breakfast</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">14.50 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item1Desc" data-design-text-token="body-md">
+                  Foul medames, hummus, labneh balls, galayet bandora, omelette, and half-and-half za&#39;atar &amp; cheese manousheh.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="breakfast" data-add-name="Oak Levantine Breakfast" data-add-price="14.50" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 2 -->
+            <article data-category="mains" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfC9eJs50B-U7pBLZ-dRFTyT7oAFrZUqXfDw2zW8CQzl09Ni6wWOjvl8s-uU4iH5VIqH5Ul5nI4aESPJTABn9bQeTb1uigbipAPO_3bFNSFcVyCUa9Yn7PModPfGYSr8XSpWnWUEWM5UFH49ccCx9WYjkyQgrp19BsU41OFqX8XsF6rNsvpGeMDxQqw1f5VLqAcmbfaLYhEhTokUfuZAKjEsQX6tL99PJPAYovQW8T8_GseuwVg3U8Ptl_BP5DvjtgGiA" alt="Claypot Chicken and Almond Rice" class="w-full h-full object-cover" data-stitch-original-src="f128bff20f9f22b3===../../images/google-maps-image-4-8fb348.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item2Title" data-design-text-token="title-lg">Claypot Chicken &amp; Kibbeh</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">11.00 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item2Desc" data-design-text-token="body-md">
+                  Slow-simmered claypot chicken served with toasted almond basmati rice, crispy kibbeh, and pomegranate warak enab.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="claypot" data-add-name="Claypot Chicken &amp; Kibbeh" data-add-price="11.00" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 3 -->
+            <article data-category="mains" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNoegx9iAuCkQkawybvNRlQAZHAut44tPSAJq55ChZa_bf3_l77LVW06erV7zCJZf0dNzR4kTqf2HSs2u2ZH9BZ-06XQ0Dwyc06w-73nh8eSqmgcxeZIlZZvoGTh2g6ksXkUOrZrxUk6XFItIBQKk6GZpufUy9QJuIT_iWTkSbofTh2S7gcKYpER9ta0b_E4XdiGyiX6pOg3ztcv4swkszpkKZvr4_AgmWQaLH09jrIjvAZYBucT89cadc62dFTnH4MOo" alt="Herb-Grilled Chicken Plate" class="w-full h-full object-cover" data-stitch-original-src="5ec46bf902f3b1b6===../../images/google-maps-image-1-8cd5c4.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item3Title" data-design-text-token="title-lg">Herb-Grilled Chicken Plate</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">9.50 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item3Desc" data-design-text-token="body-md">
+                  Char-grilled chicken breast glazed in creamy herb sauce with cheddar mashed potatoes, roasted corn, and greens.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="chicken" data-add-name="Herb-Grilled Chicken Plate" data-add-price="9.50" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 4 -->
+            <article data-category="mains" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFe-czd9XVRcf9RKMiej4ensYgBmWCWkZ-sA-OohvQ6okQmhz2pcqFnPAQTanAqAXVD3px7GpyE7qnNC_-GYeCvQu1BigKmBfNUVOgQCReq0Qm-otq6ZYJQhKybr8BrjNsJ0hBKJCShqSqjCgGvtGcMAplP2i6mbNEtQdaoX0mtrsBaFuYXK_lzbxA-LVFMMKi005RJs9Upbkqb5HBAFTvBdwJka7tBJqLqmr3Nfyms_HrFQl-LKPWofOV_iDEv3z-z-k" alt="Grilled Halloumi and Radish Salad" class="w-full h-full object-cover" data-stitch-original-src="1597c8c5b938acf8===../../images/google-maps-image-9-e8efaa.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item4Title" data-design-text-token="title-lg">Grilled Halloumi Salad</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">6.75 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item4Desc" data-design-text-token="body-md">
+                  Seared halloumi strips over crisp arugula, red radish, cherry tomatoes, and pomegranate-olive dressing.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="halloumi" data-add-name="Grilled Halloumi Salad" data-add-price="6.75" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 5 -->
+            <article data-category="drinks" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX6wEnh5O1ZTBfmzzS6QxtM1l46qTOgNiv8eOcYEA_bARqeYoqC6JVctNdwJcl0foJpNbwc7zTYVK7nkqckj400iCPkG6O5dSPzh2Vkf0_YZqC9-yVAX5VuPYjpq-gQiLdCrvYYdou9DuS3iHMQu6AyRe4ixzOL7w9kN6iYBH-sUWMUjuo6FoxFqKLawH9jLnXMvRCVr3GsNeCudY0K7U0_ZEEls0KNdTRRMbJo0cftxKLqDUB0TuaswlC6ti4Qsf8W81G" alt="Specialty Latte and Turkish Coffee" class="w-full h-full object-cover" data-stitch-original-src="658672fa15bd6f78===../../images/google-maps-image-6-8d07f0.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item5Title" data-design-text-token="title-lg">Specialty &amp; Turkish Coffee</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">3.25 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item5Desc" data-design-text-token="body-md">
+                  Single-origin espresso, silky flat white, or traditional cardamom-roasted Turkish coffee brewed fresh.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="coffee" data-add-name="Specialty &amp; Turkish Coffee" data-add-price="3.25" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Item 6 -->
+            <article data-category="drinks" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-card h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col justify-between">
+              <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOV_Y_OMXrhpx69fORo8tXIZFPD4chqIunsCku-pBACkDl2mr03IC28ZwWPatQgtSF7jtzrESTP4aptsaGcWUlda3ITswq4Z1iwNZGb7q_cIOiQK3jyAFiDXGLq5Sf_Af4UthTRS4s6c64CV-7zL-aY6J1qMDQX-QFZE1aS-zxD7W_EbEsGPEu9hzzNhFB6ipi8P8p3dwM7Lls2_YAkzGy2ONcaCp9EfNlZqLBLCe96xUcALjus5jPIlbLQ3H1UbWPWQNI" alt="French Press Mint Tea and Evening Terrace" class="w-full h-full object-cover" data-stitch-original-src="f549a92badc9f095===../../images/google-maps-image-8-ba3136.jpg">
+              </div>
+              <div class="p-5 flex flex-col gap-2 flex-1">
+                <header class="flex items-start justify-between gap-3">
+                  <h3 class="font-title text-title-lg text-on-surface" data-i18n="item6Title" data-design-text-token="title-lg">Oak Mint Tea &amp; Terrace</h3>
+                  <span class="font-label text-label-lg text-primary tabular-nums shrink-0" data-design-text-token="label-lg">8.00 JOD</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="item6Desc" data-design-text-token="body-md">
+                  Aromatic French-press mint tea paired with your choice of classic pastry or evening terrace service.
+                </p>
+              </div>
+              <footer class="px-5 pb-5 pt-2">
+                <button type="button" data-add-id="tea" data-add-name="Oak Tea Pot &amp; Terrace Combo" data-add-price="8.00" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-2 rounded bg-primary text-on-primary px-4 py-2.5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span data-i18n="btnAddOrder" data-design-text-token="label-lg">Add to Order</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Signature Spaces -->
+      <section id="spaces" class="max-w-7xl mx-auto px-gutter-lg py-12 flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg text-on-surface" data-i18n="spacesTitle" data-design-text-token="headline-lg">Choose Your Atmosphere</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-i18n="spacesSub" data-design-text-token="body-md">
+            Whether it&#39;s a sunny breakfast, a business lunch, or a late-night shisha gathering, pick the setting that fits your evening.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <!-- Space 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTagsGXxqg0jhS3hxunAbRpZ_s45aHe6TXEWilApJ40EqWFEkycnVrQMxogh0K2o-g4zQlTR-Jss557AYcaKiSHwGE32hZvZT0CqDkZPbNx6Qe9mUdAOmRuTDqgZdI0odnj2D7B5GDyjvyXrO7X_4W89AnslvT7g8J4wRrY2qf3zvxX8AcG8x7eGz4TvgD_VQBk3SxSmczGxhnruDLPg1Ib-Ky5iCWMdVeWkwc3W2-ENLiySPkjGWfjEsCeJNuAMFwPRI72Q" alt="Outdoor Olive Tree Terrace" class="w-full h-full object-cover" data-stitch-original-src="839e0e6930484209===../../images/google-maps-image-10-b5085b.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <header class="flex items-center justify-between gap-2">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-i18n="space1Title" data-design-text-token="headline-md">Olive Tree Terrace</h3>
+                  <span class="font-label text-label-sm text-secondary shrink-0" data-i18n="space1Tag" data-design-text-token="label-sm">Shisha &amp; Breeze</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="space1Desc" data-design-text-token="body-md">
+                  Open-air limestone patio beneath fairy-lit olive trees with Abdali skyline views.
+                </p>
+              </div>
+              <a href="#hero-widget" class="mt-3 inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+                <span data-i18n="spaceBookLink" data-design-text-token="label-lg">Reserve Terrace</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Space 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7lnqYQ-07DO9Dnyy60X_43pZesdnaXlPwVF6EnNEgIJhBKHeOM0bjk-W6htv9jT6h0rI5Fu9LMRbnlYEfVNVqFhWD3oZ4qi3fmE2C2YGW69rhtbWkaVhbGqY1B6m6qPdotmA8gPnTKBR5jRb9zY7uEP-HZBaDM6KoVHTQDBNauuI01qYi3CcYPKzGz9saKX_2VYsHiVC15aXpk3sPoRz_InjfrKDZXejE4FvNg9fr8SDclhdNbRmKyNMeW_G1-gexpMCS" alt="Chandelier Dining Hall" class="w-full h-full object-cover" data-stitch-original-src="bb50e6618d1c98eb===../../images/google-maps-image-5-972803.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <header class="flex items-center justify-between gap-2">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-i18n="space2Title" data-design-text-token="headline-md">Chandelier Hall</h3>
+                  <span class="font-label text-label-sm text-secondary shrink-0" data-i18n="space2Tag" data-design-text-token="label-sm">Family &amp; Dining</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="space2Desc" data-design-text-token="body-md">
+                  Bright marble-floored dining room with tailored seating for lunches and celebrations.
+                </p>
+              </div>
+              <a href="#hero-widget" class="mt-3 inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+                <span data-i18n="spaceBookLink2" data-design-text-token="label-lg">Reserve Dining Hall</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Space 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] w-full bg-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiX8pdnJ42Tl86oM81ECQT2784RPyXMyLnuP9MznL6qEIKqiMjdD7QRRqEjuGnLa-3J0LvLhnac6Ul8dGBsD0gy3qhOApD46KedR-NlaturhL5rjDJYmdmRt6rbmIrq8vBRfbvpaDlA3xZI0SPJ5P42QouEEqOTtWSdPdsmESCtacOij0ePGVP0jDRQvljrNwHHFPUSYj27fJWKKPEqzS4vDSxqnMbkMj2RYCqNAfBej-B1IhSmXzw8J8CV9hrCpUQ94gV" alt="Emerald Oak Lounge" class="w-full h-full object-cover" data-stitch-original-src="bd1a7003111c8053===../../images/google-maps-image-2-30a98e.jpg">
+            </div>
+            <div class="p-5 flex flex-col gap-2 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <header class="flex items-center justify-between gap-2">
+                  <h3 class="font-headline text-headline-md text-on-surface" data-i18n="space3Title" data-design-text-token="headline-md">Emerald Oak Lounge</h3>
+                  <span class="font-label text-label-sm text-secondary shrink-0" data-i18n="space3Tag" data-design-text-token="label-sm">VIP &amp; Meetings</span>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant" data-i18n="space3Desc" data-design-text-token="body-md">
+                  Walnut wood-paneled salon with tufted emerald leather sofas and a marble fireplace.
+                </p>
+              </div>
+              <a href="#hero-widget" class="mt-3 inline-flex items-center gap-1 font-label text-label-lg text-primary hover:underline">
+                <span data-i18n="spaceBookLink3" data-design-text-token="label-lg">Reserve VIP Lounge</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Live Match & Glass Pergola Banner -->
+      <section id="matches" class="max-w-7xl mx-auto px-gutter-lg pb-12">
+        <div class="rounded-lg bg-primary text-on-primary overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <div class="lg:col-span-7 p-8 lg:p-10 flex flex-col justify-center gap-4">
+            <span class="inline-flex items-center gap-2 self-start rounded-full bg-primary-container text-on-primary-container px-3 py-1 font-label text-label-sm" data-i18n="matchTag" data-design-text-token="label-sm">
+              Glass Pergola · Live Sports &amp; Shisha
+            </span>
+            <h2 class="font-headline text-headline-lg text-on-primary text-balance" data-i18n="matchTitle" data-design-text-token="headline-lg">
+              Match Night Under the Retractable Glass Roof
+            </h2>
+            <p class="font-body text-body-lg text-on-primary-container max-w-prose" data-i18n="matchDesc" data-design-text-token="body-lg">
+              Reserve front-row screens in our climate-controlled glass pergola with group mezze platters and signature shisha service.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#hero-widget" class="rounded bg-secondary-container text-on-secondary-container px-6 py-3 font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span data-i18n="matchCta" data-design-text-token="label-lg">Book Match Table</span>
+              </a>
+              <span class="font-label text-label-lg text-on-primary-container tabular-nums" data-i18n="matchPrice" data-design-text-token="label-lg">Group Platter + 2 Shisha · 25.00 JOD</span>
+            </div>
+          </div>
+          <div class="lg:col-span-5 min-h-[320px] bg-primary-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzcZKi_Vq_znGY0cYRnV5G_AROQ1U--Hkc1oxQqbVbjK0J-0v73DJ2fcY38koaKAzI97fLA9P4_lbhtHSaxEc5in4x-573Hod12b0MqDFJe79frFAqeDH7JmrYg1lvwC0ZSOxKJ0HxLd1Zjx7Q1B8JnBRI88clIEz5PjR_ToFSmIfyamJiOb66nLw42Xb7DQtJzHoRBUoqOvN3KP-WrE477xwlTgxl-Nh7LEd1AP-8TM0KlWdXfWlnTzSDH6c662rdO8iFIQ" alt="Glass pergola patio with live football match screen" class="w-full h-full object-cover" data-stitch-original-src="3dca01115c73a573===../../images/google-maps-image-11-e50b06.jpg">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="visit" class="bg-surface-container border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="font-headline text-headline-md text-on-surface" data-i18n="brandName" data-design-text-token="headline-md">The Oak Cafe &amp; Lounge</span>
+          <p class="font-body text-body-md text-on-surface-variant" data-i18n="footerAddr" data-design-text-token="body-md">
+            Abdali Plaza, near Amman Rotana · Amman, Jordan
+          </p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-title text-title-md text-on-surface" data-i18n="footerHoursTitle" data-design-text-token="title-md">Opening Hours</span>
+          <p class="font-body text-body-md text-on-surface-variant" data-i18n="footerHours" data-design-text-token="body-md">
+            Daily: 8:00 AM – 2:00 AM · Breakfast served until 1:00 PM
+          </p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-title text-title-md text-on-surface" data-i18n="footerContactTitle" data-design-text-token="title-md">Direct Orders &amp; Reservations</span>
+          <p class="font-body text-body-md text-on-surface-variant tabular-nums">+962 6 560 0000 · @theoakcafe.jo</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Order Bag Drawer -->
+    <aside id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end bg-on-surface/40" aria-label="Your Order">
+      <div class="w-full max-w-md bg-surface min-h-screen p-6 flex flex-col justify-between border-s border-outline-variant">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-4">
+            <h2 class="font-headline text-headline-md text-on-surface" data-i18n="drawerTitle" data-design-text-token="headline-md">Your Order Bag</h2>
+            <button id="cart-close-btn" type="button" aria-label="Close order bag" class="w-9 h-9 rounded-full bg-surface-container-low border border-outline-variant inline-flex items-center justify-center text-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div id="cart-items" class="flex flex-col gap-3">
+            <p class="font-body text-body-md text-on-surface-variant" data-i18n="drawerEmpty" data-design-text-token="body-md">Your bag is empty. Add a dish from the menu to start your order.</p>
+          </div>
+        </div>
+        <div class="border-t border-outline-variant pt-4 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-on-surface" data-i18n="drawerTotal" data-design-text-token="title-md">Total</span>
+            <span id="cart-total" class="font-title text-title-lg text-primary tabular-nums">0.00 JOD</span>
+          </div>
+          <button id="cart-checkout-btn" type="button" class="w-full rounded bg-primary text-on-primary py-3 px-5 font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span data-i18n="drawerCheckout" data-design-text-token="label-lg">Place Delivery Order</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      const i18n = {
+        en: {
+          brandName: "The Oak Cafe",
+          brandSub: "Lounge & Terrace · Abdali",
+          navMenu: "Menu",
+          navSpaces: "Spaces",
+          navMatches: "Live Matches",
+          navVisit: "Visit Us",
+          bagLabel: "Order",
+          bookCta: "Book a Table",
+          heroBadge: "Abdali, Amman · Open 8:00 AM – 2:00 AM",
+          heroTitle: "Amman's All-Day Table & Evening Olive Terrace",
+          heroSubtitle: "Start with wood-fired manousheh and Levantine breakfast, dine indoors beneath crystal chandeliers, or unwind with specialty coffee, shisha, and live matches under the olive trees.",
+          tabBook: "Reserve a Table",
+          tabOrder: "Order Delivery",
+          labelZone: "Seating Zone",
+          labelGuests: "Guests & Time",
+          labelArea: "Delivery Area in Amman",
+          btnConfirmTable: "Confirm Table",
+          btnStartOrder: "Browse Menu",
+          highlight1Title: "Valet & Terrace",
+          highlight1Sub: "Abdali Plaza entrance",
+          highlight2Title: "Express Delivery",
+          highlight2Sub: "Hot to your door in 30m",
+          menuTitle: "Signature Menu & Quick Order",
+          menuSub: "Prepared fresh to order for dine-in or fast delivery across Amman.",
+          catAll: "All",
+          catBreakfast: "Breakfast",
+          catMains: "Mains & Salads",
+          catDrinks: "Coffee & Shisha",
+          item1Title: "Oak Levantine Breakfast",
+          item1Desc: "Foul medames, hummus, labneh balls, galayet bandora, omelette, and half-and-half za'atar & cheese manousheh.",
+          item2Title: "Claypot Chicken & Kibbeh",
+          item2Desc: "Slow-simmered claypot chicken served with toasted almond basmati rice, crispy kibbeh, and pomegranate warak enab.",
+          item3Title: "Herb-Grilled Chicken Plate",
+          item3Desc: "Char-grilled chicken breast glazed in creamy herb sauce with cheddar mashed potatoes, roasted corn, and greens.",
+          item4Title: "Grilled Halloumi Salad",
+          item4Desc: "Seared halloumi strips over crisp arugula, red radish, cherry tomatoes, and pomegranate-olive dressing.",
+          item5Title: "Specialty & Turkish Coffee",
+          item5Desc: "Single-origin espresso, silky flat white, or traditional cardamom-roasted Turkish coffee brewed fresh.",
+          item6Title: "Oak Tea Pot & Terrace Combo",
+          item6Desc: "Aromatic French-press mint tea paired with your choice of classic pastry or evening terrace service.",
+          btnAddOrder: "Add to Order",
+          spacesTitle: "Choose Your Atmosphere",
+          spacesSub: "Whether it's a sunny breakfast, a business lunch, or a late-night shisha gathering, pick the setting that fits your evening.",
+          space1Title: "Olive Tree Terrace",
+          space1Tag: "Shisha & Breeze",
+          space1Desc: "Open-air limestone patio beneath fairy-lit olive trees with Abdali skyline views.",
+          space2Title: "Chandelier Hall",
+          space2Tag: "Family & Dining",
+          space2Desc: "Bright marble-floored dining room with tailored seating for lunches and celebrations.",
+          space3Title: "Emerald Oak Lounge",
+          space3Tag: "VIP & Meetings",
+          space3Desc: "Walnut wood-paneled salon with tufted emerald leather sofas and a marble fireplace.",
+          spaceBookLink: "Reserve Terrace",
+          spaceBookLink2: "Reserve Dining Hall",
+          spaceBookLink3: "Reserve VIP Lounge",
+          matchTag: "Glass Pergola · Live Sports & Shisha",
+          matchTitle: "Match Night Under the Retractable Glass Roof",
+          matchDesc: "Reserve front-row screens in our climate-controlled glass pergola with group mezze platters and signature shisha service.",
+          matchCta: "Book Match Table",
+          matchPrice: "Group Platter + 2 Shisha · 25.00 JOD",
+          footerAddr: "Abdali Plaza, near Amman Rotana · Amman, Jordan",
+          footerHoursTitle: "Opening Hours",
+          footerHours: "Daily: 8:00 AM – 2:00 AM · Breakfast served until 1:00 PM",
+          footerContactTitle: "Direct Orders & Reservations",
+          drawerTitle: "Your Order Bag",
+          drawerEmpty: "Your bag is empty. Add a dish from the menu to start your order.",
+          drawerTotal: "Total",
+          drawerCheckout: "Place Delivery Order"
+        },
+        ar: {
+          brandName: "ذا أوك كافيه",
+          brandSub: "لاونج وتراس · العبدلي",
+          navMenu: "القائمة",
+          navSpaces: "الأقسام",
+          navMatches: "المباريات المباشرة",
+          navVisit: "موقعنا",
+          bagLabel: "الطلب",
+          bookCta: "احجز طاولة",
+          heroBadge: "العبدلي، عمّان · مفتوح 8:00 صباحاً – 2:00 فجراً",
+          heroTitle: "مائدة عمّان طوال اليوم وتراس السهرات",
+          heroSubtitle: "ابدأ صباحك بالمناقيش على الحطب والفطور الشامي، أو استمتع بالغداء في الصالة، واختم يومك بالقهوة المختصة والأرجيلة ومشاهدة المباريات تحت شجر الزيتون.",
+          tabBook: "حجز طاولة",
+          tabOrder: "طلب توصيل",
+          labelZone: "اختر الجلسة",
+          labelGuests: "الأشخاص والوقت",
+          labelArea: "منطقة التوصيل في عمّان",
+          btnConfirmTable: "تأكيد الحجز",
+          btnStartOrder: "تصفح القائمة",
+          highlight1Title: "تراس وخدمة صف",
+          highlight1Sub: "مدخل العبدلي بلازا",
+          highlight2Title: "توصيل سريع",
+          highlight2Sub: "يصل ساخناً خلال 30 دقيقة",
+          menuTitle: "الأطباق الأكثر مبيعاً والطلب السريع",
+          menuSub: "يُحضّر طازجاً عند الطلب للجلسات الداخلية أو التوصيل السريع في عمّان.",
+          catAll: "الكل",
+          catBreakfast: "الفطور",
+          catMains: "الأطباق والسلطات",
+          catDrinks: "القهوة والأرجيلة",
+          item1Title: "فطور ذا أوك الشامي",
+          item1Desc: "فول مدمس، حمص، كرات لبنة، قلاية بندورة، أومليت، ومنقوشة زعتر وجبنة على الحطب.",
+          item2Title: "فخارة الدجاج والكبة",
+          item2Desc: "دجاج مطهو بالفخار مع أرز بسمتي باللوز المحمص، كبة مقلية، وورق عنب بالرمان.",
+          item3Title: "صدر دجاج مشوي بالأعشاب",
+          item3Desc: "دجاج مشوي بصوص الأعشاب الكريمي مع بطاطا مهروسة بالجبنة وذرة مشوية وخضار.",
+          item4Title: "سلطة الحلوم المشوي",
+          item4Desc: "شرائح حلوم مشوية فوق جرجير طازج، فجل أحمر، طماطم كرزية، وصلصة دبس الرمان.",
+          item5Title: "قهوة مختصة وقهوة تركية",
+          item5Desc: "إسبريسو مختص، فلات وايت، أو قهوة تركية محمصة بالهيل تُحضّر طازجة.",
+          item6Title: "إبريق شاي بالنعناع وجلسة التراس",
+          item6Desc: "شاي بالنعناع الطازج مع اختيارك من الحلويات أو خدمة التراس المسائية.",
+          btnAddOrder: "أضف للطلب",
+          spacesTitle: "اختر أجواءك المفضلة",
+          spacesSub: "سواء لفطور صباحي هادئ، غداء عمل، أو سهرة أرجيلة ومباريات، اختر القسم المناسب لك.",
+          space1Title: "تراس شجرة الزيتون",
+          space1Tag: "أرجيلة وهواء طلق",
+          space1Desc: "تراس حجري خارجي بإضاءة دافئة وإطلالة على أبراج العبدلي.",
+          space2Title: "صالة الثريا الرئيسية",
+          space2Tag: "عائلات وغداء",
+          space2Desc: "صالة داخلية أنيقة بأرضيات رخامية وجلسات مريحة للغداء والمناسبات.",
+          space3Title: "لاونج السنديان الأخضر",
+          space3Tag: "كبار الشخصيات",
+          space3Desc: "صالون كلاسيكي بخشب الجوز الفاخر وأرائك جلدية خضراء ومدفأة رخامية.",
+          spaceBookLink: "احجز في التراس",
+          spaceBookLink2: "احجز في الصالة",
+          spaceBookLink3: "احجز في اللاونج",
+          matchTag: "التراس الزجاجي · مباريات وأرجيلة",
+          matchTitle: "ليالي المباريات تحت السقف الزجاجي",
+          matchDesc: "احجز طاولتك أمام الشاشات المباشرة في القسم الزجاجي المكيف مع ضيافة المقبلات والأرجيلة.",
+          matchCta: "احجز طاولة للمباراة",
+          matchPrice: "طبق مشترك + 2 أرجيلة · 25.00 د.أ",
+          footerAddr: "العبدلي بلازا، بجانب فندق روتانا · عمّان، الأردن",
+          footerHoursTitle: "ساعات العمل",
+          footerHours: "يومياً: 8:00 صباحاً – 2:00 فجراً · الفطور حتى 1:00 ظهراً",
+          footerContactTitle: "للطلبات والحجوزات المباشرة",
+          drawerTitle: "سلة طلباتك",
+          drawerEmpty: "سلتك فارغة حالياً. أضف طبقاً من القائمة للبدء.",
+          drawerTotal: "المجموع",
+          drawerCheckout: "تأكيد طلب التوصيل"
+        }
+      };
+
+      let currentLang = "en";
+      const langBtn = document.getElementById("lang-toggle");
+      const langLabel = document.getElementById("lang-toggle-label");
+
+      langBtn.addEventListener("click", () => {
+        currentLang = currentLang === "en" ? "ar" : "en";
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+        langLabel.textContent = currentLang === "ar" ? "English" : "العربية";
+        const dict = i18n[currentLang];
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+      });
+
+      // Tabs
+      const tabBook = document.getElementById("tab-book");
+      const tabOrder = document.getElementById("tab-order");
+      const panelBook = document.getElementById("panel-book");
+      const panelOrder = document.getElementById("panel-order");
+
+      function selectTab(active) {
+        const isBook = active === "book";
+        tabBook.setAttribute("aria-selected", String(isBook));
+        tabOrder.setAttribute("aria-selected", String(!isBook));
+        tabBook.className = isBook
+          ? "rounded-sm bg-primary text-on-primary py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change"
+          : "rounded-sm text-on-surface-variant hover:text-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change";
+        tabOrder.className = !isBook
+          ? "rounded-sm bg-primary text-on-primary py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change"
+          : "rounded-sm text-on-surface-variant hover:text-on-surface py-2.5 px-4 font-label text-label-lg transition-colors duration-state-change";
+        panelBook.classList.toggle("hidden", !isBook);
+        panelOrder.classList.toggle("hidden", isBook);
+      }
+      tabBook.addEventListener("click", () => selectTab("book"));
+      tabOrder.addEventListener("click", () => selectTab("order"));
+
+      // Booking submit
+      panelBook.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const fb = document.getElementById("booking-feedback");
+        const txt = document.getElementById("booking-feedback-text");
+        txt.textContent = currentLang === "ar"
+          ? "تم استلام طلب حجزك! طاولتك بانتظارك في ذا أوك العبدلي."
+          : "Table request received! We'll hold your spot at The Oak Abdali.";
+        fb.classList.remove("hidden");
+      });
+
+      // Menu filter
+      document.querySelectorAll(".menu-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-filter");
+          document.querySelectorAll(".menu-filter-btn").forEach((b) => {
+            const active = b === btn;
+            b.setAttribute("aria-pressed", String(active));
+            b.className = active
+              ? "menu-filter-btn rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change"
+              : "menu-filter-btn rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-4 py-2 font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change";
+          });
+          document.querySelectorAll(".menu-card").forEach((card) => {
+            const match = filter === "all" || card.getAttribute("data-category") === filter;
+            card.classList.toggle("hidden", !match);
+          });
+        });
+      });
+
+      // Cart logic
+      const cart = [];
+      const cartCount = document.getElementById("cart-count");
+      const cartDrawer = document.getElementById("cart-drawer");
+      const cartItemsEl = document.getElementById("cart-items");
+      const cartTotalEl = document.getElementById("cart-total");
+
+      function renderCart() {
+        const count = cart.reduce((sum, i) => sum + i.qty, 0);
+        const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+        cartCount.textContent = String(count);
+        cartTotalEl.textContent = total.toFixed(2) + (currentLang === "ar" ? " د.أ" : " JOD");
+        if (cart.length === 0) {
+          cartItemsEl.innerHTML = `<p class="font-body text-body-md text-on-surface-variant">${i18n[currentLang].drawerEmpty}</p>`;
+          return;
+        }
+        cartItemsEl.innerHTML = cart.map((item) => `
+          <div class="rounded bg-surface-container-low border border-outline-variant p-3 flex items-center justify-between gap-3">
+            <div>
+              <p class="font-title text-title-md text-on-surface">${item.name}</p>
+              <p class="font-label text-label-sm text-on-surface-variant tabular-nums">${item.qty} × ${item.price.toFixed(2)} JOD</p>
+            </div>
+            <span class="font-label text-label-lg text-primary tabular-nums">${(item.qty * item.price).toFixed(2)} JOD</span>
+          </div>
+        `).join("");
+      }
+
+      document.querySelectorAll(".add-to-cart-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const id = btn.getAttribute("data-add-id");
+          const name = btn.getAttribute("data-add-name");
+          const price = parseFloat(btn.getAttribute("data-add-price"));
+          const existing = cart.find((i) => i.id === id);
+          if (existing) existing.qty += 1;
+          else cart.push({ id, name, price, qty: 1 });
+          renderCart();
+        });
+      });
+
+      document.getElementById("cart-open-btn").addEventListener("click", () => {
+        renderCart();
+        cartDrawer.classList.remove("hidden");
+      });
+      document.getElementById("cart-close-btn").addEventListener("click", () => {
+        cartDrawer.classList.add("hidden");
+      });
+      document.getElementById("cart-checkout-btn").addEventListener("click", () => {
+        if (cart.length === 0) return;
+        cart.length = 0;
+        renderCart();
+        cartDrawer.classList.add("hidden");
+      });
+    })();
+  </script>
+
+
+</body></html>

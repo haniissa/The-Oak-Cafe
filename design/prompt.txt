@@ -1,0 +1,1 @@
+use , honojs, daisUI  You can hotlink images from the html

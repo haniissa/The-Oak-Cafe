@@ -1,0 +1,6 @@
+{
+  "name": "The Oak Cafe & Lounge",
+  "description": "Amman's all-day Levantine table, specialty coffee house, and evening olive tree terrace in Abdali. Reserve a table or order fast delivery across Amman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

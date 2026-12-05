@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "oakcafe";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #FCF9F4;
+  --color-base-200: #F6F3EE;
+  --color-base-300: #F0EDE9;
+  --color-base-content: #1C1C19;
+
+  --color-primary: #042F1C;
+  --color-primary-content: #FFFFFF;
+
+  --color-secondary: #7F5600;
+  --color-secondary-content: #FFFFFF;
+
+  --color-accent: #FFC568;
+  --color-accent-content: #432C00;
+
+  --color-neutral: #31302D;
+  --color-neutral-content: #F3F0EB;
+
+  --color-info: #1E4631;
+  --color-info-content: #CEFBDD;
+
+  --color-success: #042F1C;
+  --color-success-content: #CEFBDD;
+
+  --color-warning: #FFC568;
+  --color-warning-content: #432C00;
+
+  --color-error: #BA1A1A;
+  --color-error-content: #FFFFFF;
+
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.75rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme {
+  --color-oak-primary: #042F1C;
+  --color-oak-on-primary: #FFFFFF;
+  --color-oak-primary-container: #1E4631;
+  --color-oak-on-primary-container: #CEFBDD;
+  --color-oak-secondary: #7F5600;
+  --color-oak-secondary-container: #FFC568;
+  --color-oak-on-secondary-container: #432C00;
+  --color-oak-surface: #FCF9F4;
+  --color-oak-surface-lowest: #FFFFFF;
+  --color-oak-surface-low: #F6F3EE;
+  --color-oak-surface-container: #F0EDE9;
+  --color-oak-surface-high: #EBE8E3;
+  --color-oak-on-surface: #1C1C19;
+  --color-oak-on-surface-variant: #414943;
+  --color-oak-outline: #717972;
+  --color-oak-outline-variant: #C1C8C1;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-headline: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-arabic: var(--font-tajawal), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FCF9F4;
+  color: #1C1C19;
+  font-family: var(--font-body);
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] p,
+html[dir="rtl"] span,
+html[dir="rtl"] button,
+html[dir="rtl"] a,
+html[dir="rtl"] input,
+html[dir="rtl"] select,
+html[dir="rtl"] textarea {
+  font-family: var(--font-arabic) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
